@@ -7,7 +7,7 @@ Also, there has to be stock for every product which is on sale.
 So that there can not be infinite sales of any product.
 When order is made the product has to become reserved.
 _________________________________________
-Basic requirements:
+# Basic requirements:
 * Login;
 * Logout;
 * Registration;
